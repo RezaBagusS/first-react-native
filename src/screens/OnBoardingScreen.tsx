@@ -1,8 +1,9 @@
 // src/screens/OnboardingScreen.tsx
 
 import React, { useState, useRef } from 'react';
-import { View, Text, StyleSheet, FlatList, Image, Dimensions, TouchableOpacity, NativeScrollEvent, NativeSyntheticEvent } from 'react-native';
-import slides, { OnboardingSlide } from '../constants/onboarding'; // Impor tipe OnboardingSlide
+import { View, Text, StyleSheet, FlatList, Dimensions, TouchableOpacity } from 'react-native';
+import slides, { OnboardingSlide } from '../constants/onboarding';
+
 
 const { width, height } = Dimensions.get('window');
 
